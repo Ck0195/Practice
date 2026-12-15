@@ -84,6 +84,28 @@
         ]
       },
       "solvedAt": "2026-12-15T15:34:42.000Z"
+    },
+    {
+      "path": "HackerRank/Java/Easy/Java-Interface/Solution.java",
+      "metadata": {
+        "platform": "HackerRank",
+        "title": "Java Interface",
+        "slug": "java-interface",
+        "difficulty": "Easy",
+        "language": "Java",
+        "url": "https://www.hackerrank.com/challenges/java-interface/problem?utm_source=chatgpt.com",
+        "solvedAt": "2026-12-15T15:37:11.000Z",
+        "patterns": [],
+        "topics": [
+          "Graph",
+          "Math"
+        ],
+        "tags": [
+          "Graph",
+          "Math"
+        ]
+      },
+      "solvedAt": "2026-12-15T15:37:11.000Z"
     }
   ]
 }

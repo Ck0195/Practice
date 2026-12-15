@@ -1,6 +1,6 @@
 # 📚 All Coding Problems
 
-> **4** problems solved across all supported platforms.
+> **5** problems solved across all supported platforms.
 
 [⬅ Back to Portfolio README](../README.md)
 
@@ -14,6 +14,7 @@
 |  Java Stdin and Stdout I | Easy | String, Math | Java | HackerRank | [View Solution](../HackerRank/Java/Easy/Java-Stdin-and-Stdout-I/README.md) |
 | Java If-Else | Easy | Graph, Math | Java | HackerRank | [View Solution](../HackerRank/Java/Easy/Java-If-Else/README.md) |
 | Java Inheritance I | Easy | String | Java | HackerRank | [View Solution](../HackerRank/Java/Easy/Java-Inheritance-I/README.md) |
+| Java Interface | Easy | Graph, Math | Java | HackerRank | [View Solution](../HackerRank/Java/Easy/Java-Interface/README.md) |
 
 ---
 
