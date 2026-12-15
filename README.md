@@ -2,7 +2,7 @@
 
 > Automatically organized, analyzed, and updated by **CodeSyncVault**.
 
-[![Total Solved](https://img.shields.io/badge/Total%20Solved-5-6e40c9)](docs/AllProblems.md) [![Basic](https://img.shields.io/badge/Basic-1-4c9aff)](docs/Basic.md) [![Easy](https://img.shields.io/badge/Easy-4-2ea44f)](docs/Easy.md) [![Medium](https://img.shields.io/badge/Medium-0-f9a825)](docs/Medium.md) [![Hard](https://img.shields.io/badge/Hard-0-d73a49)](docs/Hard.md) [![Powered by CodeSyncVault](https://img.shields.io/badge/Powered%20by-CodeSyncVault-6e40c9)](https://github.com/vivekkushwahaofficial/CodeSyncVault)
+[![Total Solved](https://img.shields.io/badge/Total%20Solved-6-6e40c9)](docs/AllProblems.md) [![Basic](https://img.shields.io/badge/Basic-1-4c9aff)](docs/Basic.md) [![Easy](https://img.shields.io/badge/Easy-4-2ea44f)](docs/Easy.md) [![Medium](https://img.shields.io/badge/Medium-1-f9a825)](docs/Medium.md) [![Hard](https://img.shields.io/badge/Hard-0-d73a49)](docs/Hard.md) [![Powered by CodeSyncVault](https://img.shields.io/badge/Powered%20by-CodeSyncVault-6e40c9)](https://github.com/vivekkushwahaofficial/CodeSyncVault)
 
 ---
 
@@ -17,20 +17,20 @@
 
 | Metric | Count |
 | --- | ---: |
-| 🏆 Total Solved | 5 |
+| 🏆 Total Solved | 6 |
 | 🔵 Basic | 1 |
 | 🟢 Easy | 4 |
-| 🟠 Medium | 0 |
+| 🟠 Medium | 1 |
 | 🔴 Hard | 0 |
 
 ## 📈 Progress
 
 | Difficulty | Progress | Solved |
 | --- | --- | ---: |
-| 🔵 Basic | ████░░░░░░░░░░░░░░░░ 20% | 1/5 |
-| 🟢 Easy | ████████████████░░░░ 80% | 4/5 |
-| 🟠 Medium | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/5 |
-| 🔴 Hard | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/5 |
+| 🔵 Basic | ███░░░░░░░░░░░░░░░░░ 17% | 1/6 |
+| 🟢 Easy | █████████████░░░░░░░ 67% | 4/6 |
+| 🟠 Medium | ███░░░░░░░░░░░░░░░░░ 17% | 1/6 |
+| 🔴 Hard | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/6 |
 
 ## 🔥 Coding Activity
 
@@ -44,7 +44,7 @@ _No pattern data yet._
 
 | Topic | Problems |
 | --- | ---: |
-| [Math](topics/Math.md) | 3 |
+| [Math](topics/Math.md) | 4 |
 | [Graph](topics/Graph.md) | 2 |
 | [String](topics/String.md) | 2 |
 | [Array](topics/Array.md) | 1 |
@@ -53,19 +53,20 @@ _No pattern data yet._
 
 | Language | Problems |
 | --- | ---: |
-| Java | 5 |
+| Java | 6 |
 
 ## 🌐 Platforms
 
 | Platform | Problems |
 | --- | ---: |
-| HackerRank | 4 |
+| HackerRank | 5 |
 | GeeksforGeeks | 1 |
 
 ## 🕒 Recently Solved
 
 | Problem | Difficulty | Language | Platform | Date |
 | --- | --- | --- | --- | --- |
+| [Can You Access?](HackerRank/Java/Medium/Can-You-Access/README.md) | Medium | Java | HackerRank | 2026-12-15 |
 | [Java Interface](HackerRank/Java/Easy/Java-Interface/README.md) | Easy | Java | HackerRank | 2026-12-15 |
 | [Java Inheritance I](HackerRank/Java/Easy/Java-Inheritance-I/README.md) | Easy | Java | HackerRank | 2026-12-15 |
 | [Largest in Array](gfg/Java/Basic/Largest-in-Array/README.md) | Basic | Java | GeeksforGeeks | 2026-11-26 |

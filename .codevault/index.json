@@ -106,6 +106,26 @@
         ]
       },
       "solvedAt": "2026-12-15T15:37:11.000Z"
+    },
+    {
+      "path": "HackerRank/Java/Medium/Can-You-Access/Solution.java",
+      "metadata": {
+        "platform": "HackerRank",
+        "title": "Can You Access?",
+        "slug": "can-you-access",
+        "difficulty": "Medium",
+        "language": "Java",
+        "url": "https://www.hackerrank.com/challenges/can-you-access/problem?utm_source=chatgpt.com",
+        "solvedAt": "2026-12-15T15:42:22.000Z",
+        "patterns": [],
+        "topics": [
+          "Math"
+        ],
+        "tags": [
+          "Math"
+        ]
+      },
+      "solvedAt": "2026-12-15T15:42:22.000Z"
     }
   ]
 }
