@@ -64,6 +64,26 @@
         ]
       },
       "solvedAt": "2026-11-26T15:41:28.122Z"
+    },
+    {
+      "path": "HackerRank/Java/Easy/Java-Inheritance-I/Solution.java",
+      "metadata": {
+        "platform": "HackerRank",
+        "title": "Java Inheritance I",
+        "slug": "java-inheritance-1",
+        "difficulty": "Easy",
+        "language": "Java",
+        "url": "https://www.hackerrank.com/challenges/java-inheritance-1/problem?utm_source=chatgpt.com",
+        "solvedAt": "2026-12-15T15:34:42.000Z",
+        "patterns": [],
+        "topics": [
+          "String"
+        ],
+        "tags": [
+          "String"
+        ]
+      },
+      "solvedAt": "2026-12-15T15:34:42.000Z"
     }
   ]
 }

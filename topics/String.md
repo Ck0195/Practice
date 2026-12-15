@@ -1,6 +1,6 @@
 # String
 
-> 1 problem classified under this topic.
+> 2 problems classified under this topic.
 
 [← Back to README](../README.md) · [All Problems](../docs/AllProblems.md)
 
@@ -9,6 +9,7 @@
 | Problem | Difficulty | Primary Tags | Language | Platform | Solution |
 | --- | --- | --- | --- | --- | --- |
 |  Java Stdin and Stdout I | Easy | String, Math | Java | HackerRank | [View Solution](../HackerRank/Java/Easy/Java-Stdin-and-Stdout-I/README.md) |
+| Java Inheritance I | Easy | String | Java | HackerRank | [View Solution](../HackerRank/Java/Easy/Java-Inheritance-I/README.md) |
 
 ---
 
