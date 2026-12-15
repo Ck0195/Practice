@@ -240,6 +240,26 @@
         ]
       },
       "solvedAt": "2026-12-15T17:06:25.000Z"
+    },
+    {
+      "path": "HackerRank/Java/Easy/Java-Singleton-Pattern/Solution.java",
+      "metadata": {
+        "platform": "HackerRank",
+        "title": "Java Singleton Pattern",
+        "slug": "java-singleton",
+        "difficulty": "Easy",
+        "language": "Java",
+        "url": "https://www.hackerrank.com/challenges/java-singleton/problem?utm_source=chatgpt.com",
+        "solvedAt": "2026-12-15T17:48:27.000Z",
+        "patterns": [],
+        "topics": [
+          "String"
+        ],
+        "tags": [
+          "String"
+        ]
+      },
+      "solvedAt": "2026-12-15T17:48:27.000Z"
     }
   ]
 }
