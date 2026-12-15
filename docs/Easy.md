@@ -1,6 +1,6 @@
 # 🟢 Easy Problems
 
-**Total Problems Solved:** 7
+**Total Problems Solved:** 8
 
 [⬅ Back to Portfolio README](../README.md) | [📚 All Problems](AllProblems.md) | [📈 Statistics](../stats/progress.md)
 
@@ -15,6 +15,7 @@
 | Java Int to String | Easy | String, Math | Java | HackerRank | [View Solution](../HackerRank/Java/Easy/Java-Int-to-String/README.md) |
 | Java Interface | Easy | Graph, Math | Java | HackerRank | [View Solution](../HackerRank/Java/Easy/Java-Interface/README.md) |
 | Java List | Easy | String, Math | Java | HackerRank | [View Solution](../HackerRank/Java/Easy/Java-List/README.md) |
+| Java Strings Introduction | Easy | Hash Map, String, Hashing, Math, Sorting | Java | HackerRank | [View Solution](../HackerRank/Java/Easy/Java-Strings-Introduction/README.md) |
 
 ---
 
