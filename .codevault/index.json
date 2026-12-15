@@ -220,6 +220,26 @@
         "spaceComplexity": "O(n)"
       },
       "solvedAt": "2026-12-15T17:00:32.000Z"
+    },
+    {
+      "path": "HackerRank/Java/Easy/Day-4-Class-vs.-Instance/Solution.java",
+      "metadata": {
+        "platform": "HackerRank",
+        "title": "Day 4: Class vs. Instance",
+        "slug": "30-class-vs-instance",
+        "difficulty": "Easy",
+        "language": "Java",
+        "url": "https://www.hackerrank.com/challenges/30-class-vs-instance/problem?utm_source=chatgpt.com",
+        "solvedAt": "2026-12-15T17:06:25.000Z",
+        "patterns": [],
+        "topics": [
+          "Math"
+        ],
+        "tags": [
+          "Math"
+        ]
+      },
+      "solvedAt": "2026-12-15T17:06:25.000Z"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Math
 
-> 8 problems classified under this topic.
+> 9 problems classified under this topic.
 
 [← Back to README](../README.md) · [All Problems](../docs/AllProblems.md)
 
@@ -16,6 +16,7 @@
 | Java Int to String | Easy | String, Math | Java | HackerRank | [View Solution](../HackerRank/Java/Easy/Java-Int-to-String/README.md) |
 | Java List | Easy | String, Math | Java | HackerRank | [View Solution](../HackerRank/Java/Easy/Java-List/README.md) |
 | Java Strings Introduction | Easy | Hash Map, String, Hashing, Math, Sorting | Java | HackerRank | [View Solution](../HackerRank/Java/Easy/Java-Strings-Introduction/README.md) |
+| Day 4: Class vs. Instance | Easy | Math | Java | HackerRank | [View Solution](../HackerRank/Java/Easy/Day-4-Class-vs.-Instance/README.md) |
 
 ---
 

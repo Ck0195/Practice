@@ -1,6 +1,6 @@
 # 📚 All Coding Problems
 
-> **10** problems solved across all supported platforms.
+> **11** problems solved across all supported platforms.
 
 [⬅ Back to Portfolio README](../README.md)
 
@@ -13,6 +13,7 @@
 | Largest in Array | Basic | Array | Java | gfg | [View Solution](../gfg/Java/Basic/Largest-in-Array/README.md) |
 |  Java Stdin and Stdout I | Easy | String, Math | Java | HackerRank | [View Solution](../HackerRank/Java/Easy/Java-Stdin-and-Stdout-I/README.md) |
 | Can You Access? | Medium | Math | Java | HackerRank | [View Solution](../HackerRank/Java/Medium/Can-You-Access/README.md) |
+| Day 4: Class vs. Instance | Easy | Math | Java | HackerRank | [View Solution](../HackerRank/Java/Easy/Day-4-Class-vs.-Instance/README.md) |
 | Java Exception Handling | Easy | Math | Java | HackerRank | [View Solution](../HackerRank/Java/Easy/Java-Exception-Handling/README.md) |
 | Java If-Else | Easy | Graph, Math | Java | HackerRank | [View Solution](../HackerRank/Java/Easy/Java-If-Else/README.md) |
 | Java Inheritance I | Easy | String | Java | HackerRank | [View Solution](../HackerRank/Java/Easy/Java-Inheritance-I/README.md) |
