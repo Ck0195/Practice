@@ -1,6 +1,6 @@
 # Math
 
-> 4 problems classified under this topic.
+> 5 problems classified under this topic.
 
 [← Back to README](../README.md) · [All Problems](../docs/AllProblems.md)
 
@@ -12,6 +12,7 @@
 |  Java Stdin and Stdout I | Easy | String, Math | Java | HackerRank | [View Solution](../HackerRank/Java/Easy/Java-Stdin-and-Stdout-I/README.md) |
 | Java Interface | Easy | Graph, Math | Java | HackerRank | [View Solution](../HackerRank/Java/Easy/Java-Interface/README.md) |
 | Can You Access? | Medium | Math | Java | HackerRank | [View Solution](../HackerRank/Java/Medium/Can-You-Access/README.md) |
+| Java Exception Handling | Easy | Math | Java | HackerRank | [View Solution](../HackerRank/Java/Easy/Java-Exception-Handling/README.md) |
 
 ---
 

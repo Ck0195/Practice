@@ -126,6 +126,26 @@
         ]
       },
       "solvedAt": "2026-12-15T15:42:22.000Z"
+    },
+    {
+      "path": "HackerRank/Java/Easy/Java-Exception-Handling/Solution.java",
+      "metadata": {
+        "platform": "HackerRank",
+        "title": "Java Exception Handling",
+        "slug": "java-exception-handling",
+        "difficulty": "Easy",
+        "language": "Java",
+        "url": "https://www.hackerrank.com/challenges/java-exception-handling/problem?utm_source=chatgpt.com",
+        "solvedAt": "2026-12-15T16:10:34.000Z",
+        "patterns": [],
+        "topics": [
+          "Math"
+        ],
+        "tags": [
+          "Math"
+        ]
+      },
+      "solvedAt": "2026-12-15T16:10:34.000Z"
     }
   ]
 }
