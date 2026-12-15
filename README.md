@@ -2,7 +2,7 @@
 
 > Automatically organized, analyzed, and updated by **CodeSyncVault**.
 
-[![Total Solved](https://img.shields.io/badge/Total%20Solved-7-6e40c9)](docs/AllProblems.md) [![Basic](https://img.shields.io/badge/Basic-1-4c9aff)](docs/Basic.md) [![Easy](https://img.shields.io/badge/Easy-5-2ea44f)](docs/Easy.md) [![Medium](https://img.shields.io/badge/Medium-1-f9a825)](docs/Medium.md) [![Hard](https://img.shields.io/badge/Hard-0-d73a49)](docs/Hard.md) [![Powered by CodeSyncVault](https://img.shields.io/badge/Powered%20by-CodeSyncVault-6e40c9)](https://github.com/vivekkushwahaofficial/CodeSyncVault)
+[![Total Solved](https://img.shields.io/badge/Total%20Solved-8-6e40c9)](docs/AllProblems.md) [![Basic](https://img.shields.io/badge/Basic-1-4c9aff)](docs/Basic.md) [![Easy](https://img.shields.io/badge/Easy-6-2ea44f)](docs/Easy.md) [![Medium](https://img.shields.io/badge/Medium-1-f9a825)](docs/Medium.md) [![Hard](https://img.shields.io/badge/Hard-0-d73a49)](docs/Hard.md) [![Powered by CodeSyncVault](https://img.shields.io/badge/Powered%20by-CodeSyncVault-6e40c9)](https://github.com/vivekkushwahaofficial/CodeSyncVault)
 
 ---
 
@@ -17,9 +17,9 @@
 
 | Metric | Count |
 | --- | ---: |
-| 🏆 Total Solved | 7 |
+| 🏆 Total Solved | 8 |
 | 🔵 Basic | 1 |
-| 🟢 Easy | 5 |
+| 🟢 Easy | 6 |
 | 🟠 Medium | 1 |
 | 🔴 Hard | 0 |
 
@@ -27,10 +27,10 @@
 
 | Difficulty | Progress | Solved |
 | --- | --- | ---: |
-| 🔵 Basic | ███░░░░░░░░░░░░░░░░░ 14% | 1/7 |
-| 🟢 Easy | ██████████████░░░░░░ 71% | 5/7 |
-| 🟠 Medium | ███░░░░░░░░░░░░░░░░░ 14% | 1/7 |
-| 🔴 Hard | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/7 |
+| 🔵 Basic | ███░░░░░░░░░░░░░░░░░ 13% | 1/8 |
+| 🟢 Easy | ███████████████░░░░░ 75% | 6/8 |
+| 🟠 Medium | ███░░░░░░░░░░░░░░░░░ 13% | 1/8 |
+| 🔴 Hard | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/8 |
 
 ## 🔥 Coding Activity
 
@@ -44,28 +44,29 @@ _No pattern data yet._
 
 | Topic | Problems |
 | --- | ---: |
-| [Math](topics/Math.md) | 5 |
+| [Math](topics/Math.md) | 6 |
+| [String](topics/String.md) | 3 |
 | [Graph](topics/Graph.md) | 2 |
-| [String](topics/String.md) | 2 |
 | [Array](topics/Array.md) | 1 |
 
 ## 💻 Languages
 
 | Language | Problems |
 | --- | ---: |
-| Java | 7 |
+| Java | 8 |
 
 ## 🌐 Platforms
 
 | Platform | Problems |
 | --- | ---: |
-| HackerRank | 6 |
+| HackerRank | 7 |
 | GeeksforGeeks | 1 |
 
 ## 🕒 Recently Solved
 
 | Problem | Difficulty | Language | Platform | Date |
 | --- | --- | --- | --- | --- |
+| [Java Int to String](HackerRank/Java/Easy/Java-Int-to-String/README.md) | Easy | Java | HackerRank | 2026-12-15 |
 | [Java Exception Handling](HackerRank/Java/Easy/Java-Exception-Handling/README.md) | Easy | Java | HackerRank | 2026-12-15 |
 | [Can You Access?](HackerRank/Java/Medium/Can-You-Access/README.md) | Medium | Java | HackerRank | 2026-12-15 |
 | [Java Interface](HackerRank/Java/Easy/Java-Interface/README.md) | Easy | Java | HackerRank | 2026-12-15 |

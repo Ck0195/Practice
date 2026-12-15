@@ -146,6 +146,28 @@
         ]
       },
       "solvedAt": "2026-12-15T16:10:34.000Z"
+    },
+    {
+      "path": "HackerRank/Java/Easy/Java-Int-to-String/Solution.java",
+      "metadata": {
+        "platform": "HackerRank",
+        "title": "Java Int to String",
+        "slug": "java-int-to-string",
+        "difficulty": "Easy",
+        "language": "Java",
+        "url": "https://www.hackerrank.com/challenges/java-int-to-string/problem?utm_source=chatgpt.com",
+        "solvedAt": "2026-12-15T16:13:19.000Z",
+        "patterns": [],
+        "topics": [
+          "String",
+          "Math"
+        ],
+        "tags": [
+          "String",
+          "Math"
+        ]
+      },
+      "solvedAt": "2026-12-15T16:13:19.000Z"
     }
   ]
 }

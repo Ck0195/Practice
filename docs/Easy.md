@@ -1,6 +1,6 @@
 # 🟢 Easy Problems
 
-**Total Problems Solved:** 5
+**Total Problems Solved:** 6
 
 [⬅ Back to Portfolio README](../README.md) | [📚 All Problems](AllProblems.md) | [📈 Statistics](../stats/progress.md)
 
@@ -12,6 +12,7 @@
 | Java Exception Handling | Easy | Math | Java | HackerRank | [View Solution](../HackerRank/Java/Easy/Java-Exception-Handling/README.md) |
 | Java If-Else | Easy | Graph, Math | Java | HackerRank | [View Solution](../HackerRank/Java/Easy/Java-If-Else/README.md) |
 | Java Inheritance I | Easy | String | Java | HackerRank | [View Solution](../HackerRank/Java/Easy/Java-Inheritance-I/README.md) |
+| Java Int to String | Easy | String, Math | Java | HackerRank | [View Solution](../HackerRank/Java/Easy/Java-Int-to-String/README.md) |
 | Java Interface | Easy | Graph, Math | Java | HackerRank | [View Solution](../HackerRank/Java/Easy/Java-Interface/README.md) |
 
 ---
