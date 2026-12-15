@@ -168,6 +168,28 @@
         ]
       },
       "solvedAt": "2026-12-15T16:13:19.000Z"
+    },
+    {
+      "path": "HackerRank/Java/Easy/Java-List/Solution.java",
+      "metadata": {
+        "platform": "HackerRank",
+        "title": "Java List",
+        "slug": "java-list",
+        "difficulty": "Easy",
+        "language": "Java",
+        "url": "https://www.hackerrank.com/challenges/java-list/problem?utm_source=chatgpt.com",
+        "solvedAt": "2026-12-15T16:52:40.000Z",
+        "patterns": [],
+        "topics": [
+          "String",
+          "Math"
+        ],
+        "tags": [
+          "String",
+          "Math"
+        ]
+      },
+      "solvedAt": "2026-12-15T16:52:40.000Z"
     }
   ]
 }
