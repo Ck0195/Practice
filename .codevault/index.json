@@ -376,6 +376,36 @@
         "spaceComplexity": "O(n)"
       },
       "solvedAt": "2026-12-17T17:26:08.933Z"
+    },
+    {
+      "path": "LeetCode/C++/medium/Container-With-Most-Water/Solution.cpp",
+      "metadata": {
+        "platform": "LeetCode",
+        "title": "Container With Most Water",
+        "slug": "container-with-most-water",
+        "difficulty": "medium",
+        "language": "C++",
+        "url": "https://leetcode.com/problems/container-with-most-water/submissions/2219365142/",
+        "tags": [
+          "Array",
+          "Two Pointers",
+          "Greedy",
+          "Two Pointer",
+          "Math"
+        ],
+        "solvedAt": "2026-12-17T18:06:50.174Z",
+        "patterns": [
+          "Two Pointer",
+          "Greedy"
+        ],
+        "topics": [
+          "Array",
+          "Math"
+        ],
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(1)"
+      },
+      "solvedAt": "2026-12-17T18:06:50.174Z"
     }
   ]
 }

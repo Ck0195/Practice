@@ -1,6 +1,6 @@
 # Math
 
-> 11 problems classified under this topic.
+> 12 problems classified under this topic.
 
 [← Back to README](../README.md) · [All Problems](../docs/AllProblems.md)
 
@@ -19,6 +19,7 @@
 | Day 4: Class vs. Instance | Easy | Math | Java | HackerRank | [View Solution](../HackerRank/Java/Easy/Day-4-Class-vs.-Instance/README.md) |
 | Two Sum | Easy | Array, Hash Table, Hash Map, Math | C++ | LeetCode | [View Solution](../LeetCode/C++/easy/Two-Sum/README.md) |
 | Contains Duplicate | Easy | Array, Hash Table, Sorting, Hash Map, Math | C++ | LeetCode | [View Solution](../LeetCode/C++/easy/Contains-Duplicate/README.md) |
+| Container With Most Water | Medium | Array, Two Pointers, Greedy, Two Pointer, Math | C++ | LeetCode | [View Solution](../LeetCode/C++/medium/Container-With-Most-Water/README.md) |
 
 ---
 
