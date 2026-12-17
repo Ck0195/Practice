@@ -2,7 +2,7 @@
 
 > Automatically organized, analyzed, and updated by **CodeSyncVault**.
 
-[![Total Solved](https://img.shields.io/badge/Total%20Solved-13-6e40c9)](docs/AllProblems.md) [![Basic](https://img.shields.io/badge/Basic-1-4c9aff)](docs/Basic.md) [![Easy](https://img.shields.io/badge/Easy-11-2ea44f)](docs/Easy.md) [![Medium](https://img.shields.io/badge/Medium-1-f9a825)](docs/Medium.md) [![Hard](https://img.shields.io/badge/Hard-0-d73a49)](docs/Hard.md) [![Powered by CodeSyncVault](https://img.shields.io/badge/Powered%20by-CodeSyncVault-6e40c9)](https://github.com/vivekkushwahaofficial/CodeSyncVault)
+[![Total Solved](https://img.shields.io/badge/Total%20Solved-14-6e40c9)](docs/AllProblems.md) [![Basic](https://img.shields.io/badge/Basic-1-4c9aff)](docs/Basic.md) [![Easy](https://img.shields.io/badge/Easy-12-2ea44f)](docs/Easy.md) [![Medium](https://img.shields.io/badge/Medium-1-f9a825)](docs/Medium.md) [![Hard](https://img.shields.io/badge/Hard-0-d73a49)](docs/Hard.md) [![Powered by CodeSyncVault](https://img.shields.io/badge/Powered%20by-CodeSyncVault-6e40c9)](https://github.com/vivekkushwahaofficial/CodeSyncVault)
 
 ---
 
@@ -17,9 +17,9 @@
 
 | Metric | Count |
 | --- | ---: |
-| 🏆 Total Solved | 13 |
+| 🏆 Total Solved | 14 |
 | 🔵 Basic | 1 |
-| 🟢 Easy | 11 |
+| 🟢 Easy | 12 |
 | 🟠 Medium | 1 |
 | 🔴 Hard | 0 |
 
@@ -27,10 +27,10 @@
 
 | Difficulty | Progress | Solved |
 | --- | --- | ---: |
-| 🔵 Basic | ██░░░░░░░░░░░░░░░░░░ 8% | 1/13 |
-| 🟢 Easy | █████████████████░░░ 85% | 11/13 |
-| 🟠 Medium | ██░░░░░░░░░░░░░░░░░░ 8% | 1/13 |
-| 🔴 Hard | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/13 |
+| 🔵 Basic | █░░░░░░░░░░░░░░░░░░░ 7% | 1/14 |
+| 🟢 Easy | █████████████████░░░ 86% | 12/14 |
+| 🟠 Medium | █░░░░░░░░░░░░░░░░░░░ 7% | 1/14 |
+| 🔴 Hard | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/14 |
 
 ## 🔥 Coding Activity
 
@@ -40,15 +40,16 @@
 
 | Pattern | Problems |
 | --- | ---: |
-| [Hash Map](patterns/Hash%20Map.md) | 2 |
+| [Hash Map](patterns/Hash%20Map.md) | 3 |
+| [Sorting](patterns/Sorting.md) | 1 |
 
 ## 📚 Topic Index
 
 | Topic | Problems |
 | --- | ---: |
-| [Math](topics/Math.md) | 10 |
+| [Math](topics/Math.md) | 11 |
 | [String](topics/String.md) | 6 |
-| [Array](topics/Array.md) | 2 |
+| [Array](topics/Array.md) | 3 |
 | [Graph](topics/Graph.md) | 2 |
 | [Hashing](topics/Hashing.md) | 1 |
 
@@ -57,20 +58,21 @@
 | Language | Problems |
 | --- | ---: |
 | Java | 12 |
-| C++ | 1 |
+| C++ | 2 |
 
 ## 🌐 Platforms
 
 | Platform | Problems |
 | --- | ---: |
 | HackerRank | 11 |
+| LeetCode | 2 |
 | GeeksforGeeks | 1 |
-| LeetCode | 1 |
 
 ## 🕒 Recently Solved
 
 | Problem | Difficulty | Language | Platform | Date |
 | --- | --- | --- | --- | --- |
+| [Contains Duplicate](LeetCode/C%2B%2B/easy/Contains-Duplicate/README.md) | Easy | C++ | LeetCode | 2026-12-17 |
 | [Two Sum](LeetCode/C%2B%2B/easy/Two-Sum/README.md) | Easy | C++ | LeetCode | 2026-12-17 |
 | [Java Singleton Pattern](HackerRank/Java/Easy/Java-Singleton-Pattern/README.md) | Easy | Java | HackerRank | 2026-12-15 |
 | [Day 4: Class vs. Instance](HackerRank/Java/Easy/Day-4-Class-vs.-Instance/README.md) | Easy | Java | HackerRank | 2026-12-15 |
@@ -80,7 +82,6 @@
 | [Java Exception Handling](HackerRank/Java/Easy/Java-Exception-Handling/README.md) | Easy | Java | HackerRank | 2026-12-15 |
 | [Can You Access?](HackerRank/Java/Medium/Can-You-Access/README.md) | Medium | Java | HackerRank | 2026-12-15 |
 | [Java Interface](HackerRank/Java/Easy/Java-Interface/README.md) | Easy | Java | HackerRank | 2026-12-15 |
-| [Java Inheritance I](HackerRank/Java/Easy/Java-Inheritance-I/README.md) | Easy | Java | HackerRank | 2026-12-15 |
 
 ## 📚 Solution Documentation
 

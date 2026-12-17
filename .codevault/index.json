@@ -288,6 +288,36 @@
         "spaceComplexity": "O(n)"
       },
       "solvedAt": "2026-12-17T17:03:03.679Z"
+    },
+    {
+      "path": "LeetCode/C++/easy/Contains-Duplicate/Solution.cpp",
+      "metadata": {
+        "platform": "LeetCode",
+        "title": "Contains Duplicate",
+        "slug": "contains-duplicate",
+        "difficulty": "easy",
+        "language": "C++",
+        "url": "https://leetcode.com/problems/contains-duplicate/submissions/2219323128/",
+        "tags": [
+          "Array",
+          "Hash Table",
+          "Sorting",
+          "Hash Map",
+          "Math"
+        ],
+        "solvedAt": "2026-12-17T17:11:23.541Z",
+        "patterns": [
+          "Hash Map",
+          "Sorting"
+        ],
+        "topics": [
+          "Array",
+          "Math"
+        ],
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(n)"
+      },
+      "solvedAt": "2026-12-17T17:11:23.541Z"
     }
   ]
 }

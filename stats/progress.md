@@ -10,49 +10,50 @@
 
 | Metric | Count | Percentage |
 | --- | ---: | ---: |
-| 🏆 Total Solved | 13 | 100% |
-| 🔵 Basic | 1 | 8% |
-| 🟢 Easy | 11 | 85% |
-| 🟠 Medium | 1 | 8% |
+| 🏆 Total Solved | 14 | 100% |
+| 🔵 Basic | 1 | 7% |
+| 🟢 Easy | 12 | 86% |
+| 🟠 Medium | 1 | 7% |
 | 🔴 Hard | 0 | 0% |
 
 ## 🎯 Difficulty Distribution
 
 | Difficulty | Progress | Solved |
 | --- | --- | ---: |
-| 🔵 Basic | ██░░░░░░░░░░░░░░░░░░ 8% | 1/13 |
-| 🟢 Easy | █████████████████░░░ 85% | 11/13 |
-| 🟠 Medium | ██░░░░░░░░░░░░░░░░░░ 8% | 1/13 |
-| 🔴 Hard | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/13 |
+| 🔵 Basic | █░░░░░░░░░░░░░░░░░░░ 7% | 1/14 |
+| 🟢 Easy | █████████████████░░░ 86% | 12/14 |
+| 🟠 Medium | █░░░░░░░░░░░░░░░░░░░ 7% | 1/14 |
+| 🔴 Hard | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/14 |
 
 ## 🌐 Platform Distribution
 
 | Platform | Problems |
 | --- | ---: |
 | HackerRank | 11 |
+| LeetCode | 2 |
 | gfg | 1 |
-| LeetCode | 1 |
 
 ## 💻 Language Distribution
 
 | Language | Problems |
 | --- | ---: |
 | Java | 12 |
-| C++ | 1 |
+| C++ | 2 |
 
 ## 🧩 Pattern Distribution
 
 | Pattern | Problems |
 | --- | ---: |
-| Hash Map | 2 |
+| Hash Map | 3 |
+| Sorting | 1 |
 
 ## 📚 Topic Distribution
 
 | Topic | Problems |
 | --- | ---: |
-| Math | 10 |
+| Math | 11 |
 | String | 6 |
-| Array | 2 |
+| Array | 3 |
 | Graph | 2 |
 | Hashing | 1 |
 

@@ -1,6 +1,6 @@
 # 📚 All Coding Problems
 
-> **13** problems solved across all supported platforms.
+> **14** problems solved across all supported platforms.
 
 [⬅ Back to Portfolio README](../README.md)
 
@@ -22,6 +22,7 @@
 | Java List | Easy | String, Math | Java | HackerRank | [View Solution](../HackerRank/Java/Easy/Java-List/README.md) |
 | Java Singleton Pattern | Easy | String | Java | HackerRank | [View Solution](../HackerRank/Java/Easy/Java-Singleton-Pattern/README.md) |
 | Java Strings Introduction | Easy | Hash Map, String, Hashing, Math, Sorting | Java | HackerRank | [View Solution](../HackerRank/Java/Easy/Java-Strings-Introduction/README.md) |
+| Contains Duplicate | Easy | Array, Hash Table, Sorting, Hash Map, Math | C++ | LeetCode | [View Solution](../LeetCode/C%2B%2B/easy/Contains-Duplicate/README.md) |
 | Two Sum | Easy | Array, Hash Table, Hash Map, Math | C++ | LeetCode | [View Solution](../LeetCode/C%2B%2B/easy/Two-Sum/README.md) |
 
 ---
