@@ -345,6 +345,37 @@
         "spaceComplexity": "O(n)"
       },
       "solvedAt": "2026-12-17T17:21:32.839Z"
+    },
+    {
+      "path": "LeetCode/C++/easy/Majority-Element/Solution.cpp",
+      "metadata": {
+        "platform": "LeetCode",
+        "title": "Majority Element",
+        "slug": "majority-element",
+        "difficulty": "easy",
+        "language": "C++",
+        "url": "https://leetcode.com/problems/majority-element/submissions/2219334625/",
+        "tags": [
+          "Array",
+          "Hash Table",
+          "Divide and Conquer",
+          "Sorting",
+          "Counting",
+          "Boyer–Moore Majority Vote Algorithm",
+          "Hash Map"
+        ],
+        "solvedAt": "2026-12-17T17:26:08.933Z",
+        "patterns": [
+          "Hash Map",
+          "Sorting"
+        ],
+        "topics": [
+          "Array"
+        ],
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(n)"
+      },
+      "solvedAt": "2026-12-17T17:26:08.933Z"
     }
   ]
 }

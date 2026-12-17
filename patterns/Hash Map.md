@@ -1,6 +1,6 @@
 # Hash Map
 
-> 4 problems classified under this pattern.
+> 5 problems classified under this pattern.
 
 [← Back to README](../README.md) · [All Problems](../docs/AllProblems.md)
 
@@ -12,6 +12,7 @@
 | Two Sum | Easy | Array, Hash Table, Hash Map, Math | C++ | LeetCode | [View Solution](../LeetCode/C++/easy/Two-Sum/README.md) |
 | Contains Duplicate | Easy | Array, Hash Table, Sorting, Hash Map, Math | C++ | LeetCode | [View Solution](../LeetCode/C++/easy/Contains-Duplicate/README.md) |
 | Valid Anagram | Easy | Hash Table, String, Sorting, Hash Map | C++ | LeetCode | [View Solution](../LeetCode/C++/easy/Valid-Anagram/README.md) |
+| Majority Element | Easy | Array, Hash Table, Divide and Conquer, Sorting, Counting, Boyer–Moore Majority Vote Algorithm, Hash Map | C++ | LeetCode | [View Solution](../LeetCode/C++/easy/Majority-Element/README.md) |
 
 ---
 

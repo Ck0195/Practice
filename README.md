@@ -2,7 +2,7 @@
 
 > Automatically organized, analyzed, and updated by **CodeSyncVault**.
 
-[![Total Solved](https://img.shields.io/badge/Total%20Solved-15-6e40c9)](docs/AllProblems.md) [![Basic](https://img.shields.io/badge/Basic-1-4c9aff)](docs/Basic.md) [![Easy](https://img.shields.io/badge/Easy-13-2ea44f)](docs/Easy.md) [![Medium](https://img.shields.io/badge/Medium-1-f9a825)](docs/Medium.md) [![Hard](https://img.shields.io/badge/Hard-0-d73a49)](docs/Hard.md) [![Powered by CodeSyncVault](https://img.shields.io/badge/Powered%20by-CodeSyncVault-6e40c9)](https://github.com/vivekkushwahaofficial/CodeSyncVault)
+[![Total Solved](https://img.shields.io/badge/Total%20Solved-16-6e40c9)](docs/AllProblems.md) [![Basic](https://img.shields.io/badge/Basic-1-4c9aff)](docs/Basic.md) [![Easy](https://img.shields.io/badge/Easy-14-2ea44f)](docs/Easy.md) [![Medium](https://img.shields.io/badge/Medium-1-f9a825)](docs/Medium.md) [![Hard](https://img.shields.io/badge/Hard-0-d73a49)](docs/Hard.md) [![Powered by CodeSyncVault](https://img.shields.io/badge/Powered%20by-CodeSyncVault-6e40c9)](https://github.com/vivekkushwahaofficial/CodeSyncVault)
 
 ---
 
@@ -17,9 +17,9 @@
 
 | Metric | Count |
 | --- | ---: |
-| 🏆 Total Solved | 15 |
+| 🏆 Total Solved | 16 |
 | 🔵 Basic | 1 |
-| 🟢 Easy | 13 |
+| 🟢 Easy | 14 |
 | 🟠 Medium | 1 |
 | 🔴 Hard | 0 |
 
@@ -27,10 +27,10 @@
 
 | Difficulty | Progress | Solved |
 | --- | --- | ---: |
-| 🔵 Basic | █░░░░░░░░░░░░░░░░░░░ 7% | 1/15 |
-| 🟢 Easy | █████████████████░░░ 87% | 13/15 |
-| 🟠 Medium | █░░░░░░░░░░░░░░░░░░░ 7% | 1/15 |
-| 🔴 Hard | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/15 |
+| 🔵 Basic | █░░░░░░░░░░░░░░░░░░░ 6% | 1/16 |
+| 🟢 Easy | ██████████████████░░ 88% | 14/16 |
+| 🟠 Medium | █░░░░░░░░░░░░░░░░░░░ 6% | 1/16 |
+| 🔴 Hard | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/16 |
 
 ## 🔥 Coding Activity
 
@@ -40,8 +40,8 @@
 
 | Pattern | Problems |
 | --- | ---: |
-| [Hash Map](patterns/Hash%20Map.md) | 4 |
-| [Sorting](patterns/Sorting.md) | 2 |
+| [Hash Map](patterns/Hash%20Map.md) | 5 |
+| [Sorting](patterns/Sorting.md) | 3 |
 
 ## 📚 Topic Index
 
@@ -49,7 +49,7 @@
 | --- | ---: |
 | [Math](topics/Math.md) | 11 |
 | [String](topics/String.md) | 7 |
-| [Array](topics/Array.md) | 3 |
+| [Array](topics/Array.md) | 4 |
 | [Graph](topics/Graph.md) | 2 |
 | [Hashing](topics/Hashing.md) | 1 |
 
@@ -58,20 +58,21 @@
 | Language | Problems |
 | --- | ---: |
 | Java | 12 |
-| C++ | 3 |
+| C++ | 4 |
 
 ## 🌐 Platforms
 
 | Platform | Problems |
 | --- | ---: |
 | HackerRank | 11 |
-| LeetCode | 3 |
+| LeetCode | 4 |
 | GeeksforGeeks | 1 |
 
 ## 🕒 Recently Solved
 
 | Problem | Difficulty | Language | Platform | Date |
 | --- | --- | --- | --- | --- |
+| [Majority Element](LeetCode/C%2B%2B/easy/Majority-Element/README.md) | Easy | C++ | LeetCode | 2026-12-17 |
 | [Valid Anagram](LeetCode/C%2B%2B/easy/Valid-Anagram/README.md) | Easy | C++ | LeetCode | 2026-12-17 |
 | [Contains Duplicate](LeetCode/C%2B%2B/easy/Contains-Duplicate/README.md) | Easy | C++ | LeetCode | 2026-12-17 |
 | [Two Sum](LeetCode/C%2B%2B/easy/Two-Sum/README.md) | Easy | C++ | LeetCode | 2026-12-17 |
@@ -81,7 +82,6 @@
 | [Java List](HackerRank/Java/Easy/Java-List/README.md) | Easy | Java | HackerRank | 2026-12-15 |
 | [Java Int to String](HackerRank/Java/Easy/Java-Int-to-String/README.md) | Easy | Java | HackerRank | 2026-12-15 |
 | [Java Exception Handling](HackerRank/Java/Easy/Java-Exception-Handling/README.md) | Easy | Java | HackerRank | 2026-12-15 |
-| [Can You Access?](HackerRank/Java/Medium/Can-You-Access/README.md) | Medium | Java | HackerRank | 2026-12-15 |
 
 ## 📚 Solution Documentation
 
