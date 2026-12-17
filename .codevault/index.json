@@ -260,6 +260,34 @@
         ]
       },
       "solvedAt": "2026-12-15T17:48:27.000Z"
+    },
+    {
+      "path": "LeetCode/C++/easy/Two-Sum/Solution.cpp",
+      "metadata": {
+        "platform": "LeetCode",
+        "title": "Two Sum",
+        "slug": "two-sum",
+        "difficulty": "easy",
+        "language": "C++",
+        "url": "https://leetcode.com/problems/two-sum/submissions/2219316580/",
+        "tags": [
+          "Array",
+          "Hash Table",
+          "Hash Map",
+          "Math"
+        ],
+        "solvedAt": "2026-12-17T17:03:03.679Z",
+        "patterns": [
+          "Hash Map"
+        ],
+        "topics": [
+          "Array",
+          "Math"
+        ],
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(n)"
+      },
+      "solvedAt": "2026-12-17T17:03:03.679Z"
     }
   ]
 }
