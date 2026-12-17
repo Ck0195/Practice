@@ -1,6 +1,6 @@
 # 🟢 Easy Problems
 
-**Total Problems Solved:** 12
+**Total Problems Solved:** 13
 
 [⬅ Back to Portfolio README](../README.md) | [📚 All Problems](AllProblems.md) | [📈 Statistics](../stats/progress.md)
 
@@ -20,6 +20,7 @@
 | Java Strings Introduction | Easy | Hash Map, String, Hashing, Math, Sorting | Java | HackerRank | [View Solution](../HackerRank/Java/Easy/Java-Strings-Introduction/README.md) |
 | Contains Duplicate | Easy | Array, Hash Table, Sorting, Hash Map, Math | C++ | LeetCode | [View Solution](../LeetCode/C%2B%2B/easy/Contains-Duplicate/README.md) |
 | Two Sum | Easy | Array, Hash Table, Hash Map, Math | C++ | LeetCode | [View Solution](../LeetCode/C%2B%2B/easy/Two-Sum/README.md) |
+| Valid Anagram | Easy | Hash Table, String, Sorting, Hash Map | C++ | LeetCode | [View Solution](../LeetCode/C%2B%2B/easy/Valid-Anagram/README.md) |
 
 ---
 
